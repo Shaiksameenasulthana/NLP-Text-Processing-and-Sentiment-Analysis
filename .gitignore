@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.env
+.env.*
+*.log
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter transient state
+.ipynb_checkpoints/
+
+# Local datasets and generated outputs
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+outputs/
+*.joblib
+*.pkl
+*.model
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local experiment exports
+*.csv
